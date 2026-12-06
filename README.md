@@ -1,4 +1,4 @@
-# Mimi — desktop
+# Mimi (Self-Improvement) – Desktop
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.4-7F52FF?logo=kotlin&logoColor=white)
 ![Compose Multiplatform](https://img.shields.io/badge/Compose-Desktop-4285F4?logo=jetpackcompose&logoColor=white)
@@ -6,7 +6,7 @@
 ![Tests](https://img.shields.io/badge/tests-1712%20passing-brightgreen)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
-**Mimi** is a personal life-organiser made of two apps I designed and built: an [Android app](https://github.com/REralph/mimi-android-app) (habits,
+**Mimi** is a personal life-organiser made of two apps I designed and built: an [Android app](https://github.com/REralph/mimi-self-improvement-android) (habits,
 calendar, tasks, gym log, dream journal) and this **Windows desktop companion**, which syncs with the
 phone over home Wi-Fi and adds a big-screen calendar, a skin-care and supplements planner, a daily
 Vitality score, and a job-application tracker that reads Gmail.
@@ -21,7 +21,7 @@ Vitality score, and a job-application tracker that reads Gmail.
 
 ## Try it (Windows 10/11, no install)
 
-1. Download `Mimi-desktop-1.1.0-windows-x64.zip` from the [latest release](https://github.com/REralph/mimi-desktop/releases/latest)
+1. Download `Mimi-desktop-1.1.0-windows-x64.zip` from the [latest release](https://github.com/REralph/mimi-self-improvement-desktop/releases/latest)
    and unzip it. Java is included.
 2. Double-click **`Start Mimi demo.bat`**. The app opens with invented sample data and a pretend phone,
    and nothing is read from or saved to your PC.
@@ -62,7 +62,7 @@ Kotlin 2.4 · Compose Multiplatform (Desktop) · Material 3 · kotlinx.serializa
 javax.crypto (AES-GCM, HMAC) · ZXing (QR codes) · Gmail REST API with OAuth 2.0 · Gradle · jpackage (MSI)
 
 The Android half (Kotlin, Jetpack Compose, Room, WorkManager) is
-**[mimi-android-app](https://github.com/REralph/mimi-android-app)**.
+**[mimi-android-app](https://github.com/REralph/mimi-self-improvement-android)**.
 
 ## Build and run
 
@@ -83,7 +83,7 @@ the Mimi Android app on the same Wi-Fi, or the demo mode.
 ## More
 
 - **[User guide](docs/USER_GUIDE.md)**: every page and setting in detail.
-- **[Mimi for Android](https://github.com/REralph/mimi-android-app)**: the phone half (Kotlin, Jetpack Compose, Room).
+- **[Mimi for Android](https://github.com/REralph/mimi-self-improvement-android)**: the phone half (Kotlin, Jetpack Compose, Room).
 
 ## Licence
 
